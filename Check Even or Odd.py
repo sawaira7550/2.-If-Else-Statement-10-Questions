@@ -4,8 +4,9 @@
 def check_even_odd(n):
     # Write your code here
     if(n%2==0):
-      return f"The {n} is Even"
-    return f"The {n} is Odd"
+      return "Even"
+    else:
+       return "Odd"
 
 n=eval(input("Enter the Number: " ))
 print(check_even_odd(n))
